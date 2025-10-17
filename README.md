@@ -30,6 +30,12 @@
 
 ```bash
 $ npm install
+
+# create prisma clienet
+$ npx prisma generate
+
+# generate schema ()
+$ npx prisma migrate dev
 ```
 
 ## Compile and run the project
